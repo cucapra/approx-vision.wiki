@@ -11,6 +11,7 @@ For the deep learning benchmarks you will need to also use the NVIDIA specialize
 [https://github.com/NVIDIA/nvidia-docker](https://github.com/NVIDIA/nvidia-docker)
 
 3) Pull whatever image you require. This is based on what task you would like to do. See the section of the wiki on that task for which image you need. Below is an example for the mbuckler/approx-vision image for dataset conversion.
+
 `> docker pull mbuckler/approx-vision`
 
 4) If you find yourself with questions outside of our specific use case then see their website for broader documentation
