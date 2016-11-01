@@ -1,0 +1,1 @@
+Using any of the dataset converters requires the use of the mbuckler/approx-vision Docker file. For instructions on how to use docker see Docker Usage.
