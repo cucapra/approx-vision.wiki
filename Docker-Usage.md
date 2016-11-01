@@ -16,6 +16,10 @@ For the deep learning benchmarks you will need to also use the NVIDIA specialize
 
 `> docker pull mbuckler/approx-vision`
 
-4) If you find yourself with questions outside of our specific use case then see their website for broader documentation
+4) Rebuilding docker images
+
+You should not need to rebuild images, and it is not recommended. If you must do so, the Dockerfiles can be found in the approx-vision/docker folder within this repo.
+
+5) If you find yourself with questions outside of our specific use case then see their website for broader documentation
 
 [https://docs.docker.com/](https://docs.docker.com/)
