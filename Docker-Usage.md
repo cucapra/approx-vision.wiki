@@ -3,11 +3,13 @@ To enable application portability this project uses Docker for package managemen
 If you only need to do only dataset conversion and/or run the non deep learning benchmarks (optical flow, stereo matching, and structure from motion) then you will only need standard Docker. 
 
 1) Install Docker
+
 [https://docs.docker.com/engine/installation/](https://docs.docker.com/engine/installation/)
 
 For the deep learning benchmarks you will need to also use the NVIDIA specialized docker. If you do not need to run these benchmarks you can safely skip this step. Note that you will also need to install the correct NVIDIA drivers for your GPU. All benchmarks use CUDA 7.5, so as long as your drivers meet requirements for CUDA 7.5 (no need to actually install CUDA 7.5) you should be fine.
 
 2) Install NVIDIA Docker
+
 [https://github.com/NVIDIA/nvidia-docker](https://github.com/NVIDIA/nvidia-docker)
 
 3) Pull whatever image you require. This is based on what task you would like to do. See the section of the wiki on that task for which image you need. Below is an example for the mbuckler/approx-vision image for dataset conversion.
@@ -15,4 +17,5 @@ For the deep learning benchmarks you will need to also use the NVIDIA specialize
 `> docker pull mbuckler/approx-vision`
 
 4) If you find yourself with questions outside of our specific use case then see their website for broader documentation
+
 [https://docs.docker.com/](https://docs.docker.com/)
