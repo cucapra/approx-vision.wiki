@@ -1,6 +1,6 @@
 Welcome to the approx-vision wiki! This wiki provides documentation on how to run the imaging pipelines, and benchmarks associated with the approx-vision project.
 
-# Pipelines for Dataset Conversion
+# Dataset Conversion
 
 CIFAR-10
 
