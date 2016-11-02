@@ -1,2 +1,74 @@
 Using any of the vision benchmarks requires the use of a Docker image. For instructions on how to install and use docker see [Docker Usage](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
 
+* LeNet
+
+`nvidia-docker run \
+-v ~/datasets/:/datasets \
+-it mbuckler/caffe /bin/bash`
+
+* ResNet
+
+`nvidia-docker run \
+-v ~/datasets:/datasets \
+-ti mbuckler/resnet /bin/bash`
+
+Edit script for location of data and versions to run
+
+`vim run-resnet-cifar10.py`
+
+Run script
+
+`python run-resnet-cifar10.py`
+
+* Faster RCNN
+
+`nvidia-docker run \
+-v ~/datasets/:/datasets \
+-it mbuckler/faster-rcnn /bin/bash`
+
+* Farneback Optical Flow
+
+`docker run \
+-v ~/datasets:/datasets \
+-v ~/workspace/approx-vision:/approx-vision \
+-it mbuckler/approx-vision /bin/bash`
+
+`cd /approx-vision/CVbenchmarks/OpticalFlow`
+
+`vim sched.py`
+
+`python sched.py`
+
+* Stereo SGBM
+
+`docker run \
+-v ~/datasets:/datasets \
+-v ~/workspace/approx-vision:/approx-vision \
+-it mbuckler/approx-vision /bin/bash`
+
+`cd /approx-vision/CVbenchmarks/Stereo`
+
+`vim sched.py`
+
+`python sched.py`
+
+* OpenMVG
+
+`docker run \
+-v ~/datasets:/datasets \
+-it mbuckler/open-mvg /bin/bash`
+
+`python EvaluationLauncher.py /opt/open-mvg/ /datasets/strecha-mvs/v0 out/`
+
+* DeepMask
+
+`nvidia-docker run \
+-v ~/datasets/coco-2014/v0:/root/deepmask-repo/data \
+-v ~/models/deepmask:/root/deepmask-repo/pretrained/ \
+-it deepmask /bin/bash`
+
+* OpenFace
+
+`nvidia-docker run \
+-v ~/datasets/:/datasets \
+-it openface /bin/bash`
