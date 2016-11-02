@@ -1,5 +1,7 @@
 Using any of the dataset converters requires the use of the mbuckler/approx-vision Docker image. For instructions on how to install and use docker see [Docker Usage](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
 
+Input version refers to the version of the data which will be taken as input by the pipeline converter, and output version refers to the pipeline version that will be used to do the conversion. For a list of the available pipeline versions and their correct inputs, see the pipeline version page.
+
 1) Acquire the docker image:
 `> docker pull mbuckler/approx-vision`
 
