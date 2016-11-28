@@ -2,14 +2,14 @@ Using any of the vision benchmarks requires the use of a Docker image. For instr
 
 * LeNet
 
-`nvidia-docker run \
--v ~/datasets/:/datasets \
+`nvidia-docker run 
+-v ~/datasets/:/datasets 
 -it mbuckler/caffe /bin/bash`
 
 * ResNet
 
-`nvidia-docker run \
--v ~/datasets:/datasets \
+`nvidia-docker run 
+-v ~/datasets:/datasets 
 -ti mbuckler/resnet /bin/bash`
 
 Edit script for location of data and versions to run
@@ -22,15 +22,15 @@ Run script
 
 * Faster RCNN
 
-`nvidia-docker run \
--v ~/datasets/:/datasets \
+`nvidia-docker run 
+-v ~/datasets/:/datasets 
 -it mbuckler/faster-rcnn /bin/bash`
 
 * Farneback Optical Flow
 
-`docker run \
--v ~/datasets:/datasets \
--v ~/workspace/approx-vision:/approx-vision \
+`docker run 
+-v ~/datasets:/datasets 
+-v ~/workspace/approx-vision:/approx-vision 
 -it mbuckler/approx-vision /bin/bash`
 
 `cd /approx-vision/CVbenchmarks/OpticalFlow`
@@ -41,9 +41,9 @@ Run script
 
 * Stereo SGBM
 
-`docker run \
--v ~/datasets:/datasets \
--v ~/workspace/approx-vision:/approx-vision \
+`docker run 
+-v ~/datasets:/datasets 
+-v ~/workspace/approx-vision:/approx-vision 
 -it mbuckler/approx-vision /bin/bash`
 
 `cd /approx-vision/CVbenchmarks/Stereo`
@@ -54,21 +54,21 @@ Run script
 
 * OpenMVG
 
-`docker run \
--v ~/datasets:/datasets \
+`docker run 
+-v ~/datasets:/datasets 
 -it mbuckler/open-mvg /bin/bash`
 
 `python EvaluationLauncher.py /opt/open-mvg/ /datasets/strecha-mvs/v0 out/`
 
 * DeepMask
 
-`nvidia-docker run \
--v ~/datasets/coco-2014/v0:/root/deepmask-repo/data \
--v ~/models/deepmask:/root/deepmask-repo/pretrained/ \
+`nvidia-docker run 
+-v ~/datasets/coco-2014/v0:/root/deepmask-repo/data 
+-v ~/models/deepmask:/root/deepmask-repo/pretrained/ 
 -it deepmask /bin/bash`
 
 * OpenFace
 
-`nvidia-docker run \
--v ~/datasets/:/datasets \
+`nvidia-docker run 
+-v ~/datasets/:/datasets 
 -it openface /bin/bash`
