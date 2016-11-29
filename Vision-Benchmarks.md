@@ -62,7 +62,7 @@ Run script
 
 * DeepMask
 
-`run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
+`nvidia-run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
 
 * OpenFace
 
