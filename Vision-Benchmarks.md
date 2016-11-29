@@ -65,10 +65,10 @@ Run script
 `nvidia-docker run 
 -v ~/datasets/coco-2014/v0:/root/deepmask-repo/data 
 -v ~/models/deepmask:/root/deepmask-repo/pretrained/ 
--it deepmask /bin/bash`
+-it mbuckler/deepmask /bin/bash`
 
 * OpenFace
 
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
--it openface /bin/bash`
+-it mbuckler/openface /bin/bash`
