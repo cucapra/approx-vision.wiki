@@ -69,3 +69,9 @@ Run script
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
 -it mbuckler/openface /bin/bash`
+
+`rm -rf data/`
+
+`ln -s /datasets/coco-2014/v0/ ./data`
+
+`th train.lua -nthreads 4 -reload /root/deepmask-repo/pretrained/deepmask/ -maxload 2000 -maxepoch 200`
