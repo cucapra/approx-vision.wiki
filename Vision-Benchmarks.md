@@ -60,6 +60,10 @@ Run script
 
 `python EvaluationLauncher.py /opt/open-mvg/ /datasets/strecha-mvs/v0 out/`
 
+`vim sched.py`
+
+`python sched.py`
+
 * DeepMask
 
 `nvidia-run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
