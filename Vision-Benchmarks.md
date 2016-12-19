@@ -66,7 +66,7 @@ Run script
 
 * DeepMask
 
-`nvidia-run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
+`nvidia-docker run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
 
 * OpenFace
 
