@@ -77,6 +77,16 @@ Train
 
 `nvidia-docker run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
 
+Link to the version you want to use
+
+`rm -rf data; ln -s /datasets/coco-2014/v0/ data`
+
+Run training
+
+NOTE: May need to edit train.lua to get arguments to stick
+
+`time th train.lua -nthreads 6 -reload /root/deepmask-repo/pretrained/deepmask/ -batch 16 -maxload 500 -testmaxload 100 -maxepoch 100`
+
 * OpenFace
 
 `nvidia-docker run 
