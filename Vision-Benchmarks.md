@@ -26,6 +26,15 @@ Run script
 -v ~/datasets/:/datasets 
 -it mbuckler/faster-rcnn /bin/bash`
 
+Link whichever version you are using
+
+`ln -s /datasets/voc-2007/v0/ /root/py-faster-rcnn/data/VOCdevkit2007/VOC2007`
+
+Train
+
+`./experiments/scripts/faster_rcnn_alt_opt.sh 0 VGG_CNN_M_1024 pascal_voc --set EXP_DIR foobar RNG_SEED 42`
+
+
 * Farneback Optical Flow
 
 `docker run 
