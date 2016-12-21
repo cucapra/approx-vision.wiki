@@ -74,7 +74,10 @@ Run script
 
 Link whichever version you are using
 
-`ln -s /datasets/voc-2007/v0/ /root/py-faster-rcnn/data/VOCdevkit2007/VOC2007`
+`rm -rf data/VOCdevkit2007/VOC2007`
+`rm -rf data/VOCdevkit2007`     
+`ln -s /datasets/voc-2007 data/VOCdevkit2007`
+`ln -s /datasets/voc-2007/v1 data/VOCdevkit2007/VOC2007`
 
 Train
 
