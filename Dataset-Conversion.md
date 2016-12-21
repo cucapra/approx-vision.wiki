@@ -4,15 +4,15 @@ Input version refers to the version of the data which will be taken as input by 
 
 1. Acquire the docker image:
 
-`> docker pull mbuckler/approx-vision`
+  `> docker pull mbuckler/approx-vision`
 
 2. Run a docker container. Include both the input data and approx-vision repo as volumes
 
-`> docker run -v <path to datasets>:/datasets -v <path to approx-vision>:/approx-vision -it mbuckler/approx-vision /bin/bash`
+  `> docker run -v <path to datasets>:/datasets -v <path to approx-vision>:/approx-vision -it mbuckler/approx-vision /bin/bash`
 
 3. Navigate to the directory associated with the dataset you are converting
 
-`> cd /approx-vision/pipelines/<dataset>`
+  `> cd /approx-vision/pipelines/<dataset>`
 
 4. Follow dataset specific instructions below: 
 
