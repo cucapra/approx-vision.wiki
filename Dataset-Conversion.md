@@ -19,6 +19,7 @@ Input version refers to the version of the data which will be taken as input by 
 4. Edit the scheduling script for the specific dataset. The scheduling script is for running multiple pipelines one after another. Most scheduling scripts allow you to choose the number of threads which are spawned, but the low res CIFAR-10 conversion script will always use 6 threads. The name for the scheduling script for each is shown below.
 
 | Dataset  | Scheduling Script |
+|:---------|:------------------|
 | CIFAR-10 | |
 | Middlebury Optical Flow | |
 | Middlebury Stereo | |
