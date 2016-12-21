@@ -27,6 +27,7 @@ Input version refers to the version of the data which will be taken as input by 
 | CASIA | |
 | LFW | |
 | COCO | |
+[Table 1]
 
 To choose which pipelines to run edit `vers_to_run` and to choose which data to run these pipelines on, edit `in_vers`. Most pipelines use virgin data (Version 0) and so `in_vers` will usually have a 0 for every `vers_to_run`, but this is not always the case. See the bechmark spreadsheet for details on which input is needed for which pipeline version.
 
