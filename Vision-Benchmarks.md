@@ -88,15 +88,16 @@ Train
 
 ## OpenFace
 
+OpenFace is separated into two steps, one for training (on the casia dataset) and one for testing (on the LFW dataset). First start by opening the docker image
+
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
 -it mbuckler/openface /bin/bash`
 
-`rm -rf data/`
+### Training
 
-`ln -s /datasets/coco-2014/v0/ ./data`
+### Testing
 
-`th train.lua -nthreads 4 -reload /root/deepmask-repo/pretrained/deepmask/ -maxload 2000 -maxepoch 200`
 
 ## DeepMask
 
