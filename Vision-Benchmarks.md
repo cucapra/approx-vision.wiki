@@ -1,6 +1,6 @@
 Using any of the vision benchmarks requires the use of a Docker image. For instructions on how to install and use docker see [Docker Usage](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
 
-* LeNet
+## LeNet
 
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
@@ -14,7 +14,7 @@ Run script
 
 `python run-lenet.py`
 
-* ResNet
+## ResNet
 
 `nvidia-docker run 
 -v ~/datasets:/datasets 
@@ -28,7 +28,45 @@ Run script
 
 `python run-resnet-cifar10.py`
 
-* Faster RCNN
+## Farneback Optical Flow
+
+`docker run 
+-v ~/datasets:/datasets 
+-v ~/workspace/approx-vision:/approx-vision 
+-it mbuckler/approx-vision /bin/bash`
+
+`cd /approx-vision/CVbenchmarks/OpticalFlow`
+
+`vim sched.py`
+
+`python sched.py`
+
+## Stereo SGBM
+
+`docker run 
+-v ~/datasets:/datasets 
+-v ~/workspace/approx-vision:/approx-vision 
+-it mbuckler/approx-vision /bin/bash`
+
+`cd /approx-vision/CVbenchmarks/Stereo`
+
+`vim sched.py`
+
+`python sched.py`
+
+## OpenMVG
+
+`docker run 
+-v ~/datasets:/datasets 
+-it mbuckler/open-mvg /bin/bash`
+
+`python EvaluationLauncher.py /opt/open-mvg/ /datasets/strecha-mvs/v0 out/`
+
+`vim sched.py`
+
+`python sched.py`
+
+## Faster RCNN
 
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
@@ -42,60 +80,7 @@ Train
 
 `./experiments/scripts/faster_rcnn_alt_opt.sh 0 VGG_CNN_M_1024 pascal_voc --set EXP_DIR foobar RNG_SEED 42`
 
-
-* Farneback Optical Flow
-
-`docker run 
--v ~/datasets:/datasets 
--v ~/workspace/approx-vision:/approx-vision 
--it mbuckler/approx-vision /bin/bash`
-
-`cd /approx-vision/CVbenchmarks/OpticalFlow`
-
-`vim sched.py`
-
-`python sched.py`
-
-* Stereo SGBM
-
-`docker run 
--v ~/datasets:/datasets 
--v ~/workspace/approx-vision:/approx-vision 
--it mbuckler/approx-vision /bin/bash`
-
-`cd /approx-vision/CVbenchmarks/Stereo`
-
-`vim sched.py`
-
-`python sched.py`
-
-* OpenMVG
-
-`docker run 
--v ~/datasets:/datasets 
--it mbuckler/open-mvg /bin/bash`
-
-`python EvaluationLauncher.py /opt/open-mvg/ /datasets/strecha-mvs/v0 out/`
-
-`vim sched.py`
-
-`python sched.py`
-
-* DeepMask
-
-`nvidia-docker run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
-
-Link to the version you want to use
-
-`rm -rf data; ln -s /datasets/coco-2014/v0/ data`
-
-Run training
-
-NOTE: May need to edit train.lua to get arguments to stick
-
-`time th train.lua -nthreads 6 -reload /root/deepmask-repo/pretrained/deepmask/ -batch 16 -maxload 500 -testmaxload 100 -maxepoch 100`
-
-* OpenFace
+## OpenFace
 
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
@@ -106,3 +91,18 @@ NOTE: May need to edit train.lua to get arguments to stick
 `ln -s /datasets/coco-2014/v0/ ./data`
 
 `th train.lua -nthreads 4 -reload /root/deepmask-repo/pretrained/deepmask/ -maxload 2000 -maxepoch 200`
+
+## DeepMask
+
+`nvidia-docker run -v ~/datasets/:/datasets -v ~/models/deepmask:/root/deepmask-repo/pretrained/ -it mbuckler/deepmask /bin/bash`
+
+Link to the version you want to use
+
+`rm -rf data; ln -s /datasets/coco-2014/v0/ data`
+
+Run training
+
+NOTE: Currently cant reload model without reloading training parameters as well. Requires hacking the train.lua script
+
+`time th train.lua -nthreads 6 -reload /root/deepmask-repo/pretrained/deepmask/ -batch 16 -maxload 500 -testmaxload 100 -maxepoch 100`
+
