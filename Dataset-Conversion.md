@@ -26,7 +26,7 @@ Input version refers to the version of the data which will be taken as input by 
 
 5. Run the scheduling script
 
-`python sched.py`
+  `python sched.py`
 
 ## High Res CIFAR-10
 
