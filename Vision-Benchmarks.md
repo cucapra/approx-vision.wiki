@@ -92,12 +92,45 @@ OpenFace is separated into two steps, one for training (on the casia dataset) an
 
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
--it mbuckler/openface /bin/bash`
+-it mbuckler/open-face-cuda /bin/bash`
 
 ### Training
 
+1. Remove any caches which were made by previous training or testing steps. Note that this step depends on which version to are running with, so the line below must be modified to fit this.
+
+  `rm /datasets/lfw/v0/cache.t7; rm /datasets/casia/v0/cache.t7;`
+
+2. Move to the training directory
+
+  `cd ~/openface/training`
+
+3. Run training on the casia dataset version of your choice. Remember to edit the below command before executing.
+
+  `th main.lua -data /datasets/casia/v0 -nGPU 1 -nDonkeys 8 -epochSize 200 -peoplePerBatch 10 -imagesPerPerson 10`
+
 ### Testing
 
+Note: this LFW experiment is taken from [this link] (https://cmusatyalab.github.io/openface/models-and-accuracies/)
+
+1. Remove any caches which were made by previous training or testing steps. Note that this step depends on which version to are running with, so the line below must be modified to fit this.
+
+  `rm /datasets/lfw/v0/cache.t7; rm /datasets/casia/v0/cache.t7;`
+
+2. Move to the top directory
+
+  `cd ~/openface`
+
+3. Generate representations with the new network. Note that the below command needs to be edited based on which version of lfw you will be testing.
+
+  `./batch-represent/main.lua -outDir evaluation/experiment0.reps -model <path-to-your-network> -data /datasets/lfw/v0`
+
+4. Move to the evaluation directory
+
+  `cd ~/openface/evaluation`
+
+5. Generate the ROC curve and the LFW accuracy
+
+  `./lfw.py experiment0 experiment0.reps`
 
 ## DeepMask
 
