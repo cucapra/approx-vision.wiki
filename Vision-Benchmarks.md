@@ -4,7 +4,15 @@ Using any of the vision benchmarks requires the use of a Docker image. For instr
 
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
--it mbuckler/caffe /bin/bash`
+-it mbuckler/lenet /bin/bash`
+
+Edit script for versions to run
+
+`vim run-lenet.py`
+
+Run script
+
+`python run-lenet.py`
 
 * ResNet
 
@@ -12,7 +20,7 @@ Using any of the vision benchmarks requires the use of a Docker image. For instr
 -v ~/datasets:/datasets 
 -ti mbuckler/resnet /bin/bash`
 
-Edit script for location of data and versions to run
+Edit script for versions to run and length of network (default is 20)
 
 `vim run-resnet-cifar10.py`
 
