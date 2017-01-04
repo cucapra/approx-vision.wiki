@@ -72,6 +72,8 @@ Run script
 -v ~/datasets/:/datasets 
 -it mbuckler/faster-rcnn /bin/bash`
 
+Use sched.py or...
+
 Link whichever version you are using
 
 `rm -rf data/VOCdevkit2007/VOC2007`
