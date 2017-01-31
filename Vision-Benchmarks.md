@@ -90,7 +90,7 @@ Train
 
 ## OpenFace
 
-OpenFace is separated into two steps, one for training (on the casia dataset) and one for testing (on the LFW dataset). First start by opening the docker image
+OpenFace is separated into two steps, one for training (on the casia dataset) and one for testing (on the LFW dataset). Ensure that you have both datasets converted to the version that you will be training and testing on. If you wish to automatically train and test then use the docker image and edit `sched.py`. Otherwise follow the specific Training and Testing directions below.
 
 `nvidia-docker run 
 -v ~/datasets/:/datasets 
