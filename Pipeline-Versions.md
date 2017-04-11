@@ -1,8 +1,8 @@
 |                             |                                                   |                                                                    | 
 |-----------------------------|---------------------------------------------------|--------------------------------------------------------------------| 
-| Pipeline Tests              |                                                   |                                                                    | 
-| Name                        | Stages Used                                       | Interpretation                                                     | 
-| General ISP Stages          |                                                   |                                                                    | 
+| **Pipeline Tests**          |                                                   |                                                                    | 
+| **Name**                    | **Stages Used**                                   | **Interpretation**                                                     | 
+| **General ISP Stages**      |                                                   |                                                                    | 
 | V0                          | None                                              | No change to data                                                  | 
 | V1                          | Rto  Rg  Rtr  Renois  Remos                       | Full reverse                                                       | 
 | V2                          | Rto  Rg  Rtr  Renois  Remos  Fto                  | Only do tone mapping                                               | 
@@ -17,7 +17,7 @@
 | V11                         | Rto  Rg  Rtr  Remos  Ftr  Fg  Fto                 | Skip only demosaic                                                 | 
 | V12                         | Rto  Rg  Rtr  Fto                                 | Only do demosaic denoise and tone map                              | 
 | V13                         | Rto  Rg  Rtr  Renois  Fto                         | Only do demosaic and tone map                                      | 
-| Quantization & Distribution |                                                   |                                                                    | 
+| **Quantization & Distribution** |                                                   |                                                                    | 
 | V1                          | Rto  Rg  Rtr  Renois  Remos                       | Raw data w/ linear sampling: 8 bits (Full reverse)                 | 
 | V14                         | V1  Requant7                                      | Raw data w/ linear sampling: 7 bits                                | 
 | V15                         | V1  Requant6                                      | Raw data w/ linear sampling: 6 bits                                | 
@@ -74,17 +74,17 @@
 | V69                         | V13  Requant 3                                    | Only demosaic w/ logarithmic sampling: 3 bits                      | 
 | V70                         | V13  Requant 2                                    | Only demosaic w/ logarithmic sampling: 2 bits                      | 
 | V71                         | V13  Requant 1                                    | Only demosaic w/ logarithmic sampling: 1 bit                       | 
-| Approximate Tone Mapping    |                                                   |                                                                    | 
+| **Approximate Tone Mapping**    |                                                   |                                                                    | 
 | V36                         | Rto  Rg  Rtr  Renois  PWLFto                      | Only do demosaic and PWL tone mapping                              | 
 | V37                         | Rto  Rg  Rtr  Renois  Remos  PWLFto               | Only do PWL tone mapping                                           | 
-| Approximate Demosaicing     |                                                   |                                                                    | 
+| **Approximate Demosaicing**     |                                                   |                                                                    | 
 | V38                         | V1  DemosSubSamp                                  | Only do subsample demosaic                                         | 
 | V39                         | V1  DemosNN                                       | Only do nearest neighbor demosaic                                  | 
 | V40                         | V1  DemosBilinInter                               | Only do bilinear interpolation demosaic                            | 
 | V41                         | Rto  Rg  Rtr  Renois  Remos  DemosSubSamp  Fto    | Only do subsample demosaic and tone mapping                        | 
 | V42                         | Rto  Rg  Rtr  Renois  Remos  DemosNN  Fto         | Only do nearest neighbor demosaic and tone mapping                 | 
 | V43                         | Rto  Rg  Rtr  Renois  Remos  DemosBilinInter  Fto | Only do bilinear interpolation demosaic and tone mapping           | 
-| Resolution                  |                                                   |                                                                    | 
+| **Resolution**                  |                                                   |                                                                    | 
 | V72/V0                      |                                                   | No change (high res CIFAR-10)                                      | 
 | V73                         |                                                   | Full reverse subsample demosaic res binning tonemap                | 
 | V74                         |                                                   | Full reverse subsample demosaic 1/16 res binning tonemap           | 
