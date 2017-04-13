@@ -1,10 +1,10 @@
 ## Pipeline Command Line Interface
 
-Pipeline CLI is an interface that let's users convert an image into a new image that is processed through a predefined image processing pipeline. An image processing pipeline is simply a list of image processing stages and examples of such image processing stages are 
+Pipeline CLI is an interface that let's users convert an image into a new image by processing the original image through a predefined image processing pipeline. And an image processing pipeline is simply a list of image processing stages and examples of such image processing stages are 
 + Scale
 + Descale
 + GamutMap
-+ etc. (for full list see PipelineUtil.h)
++ etc. (for full list see `core/PipelineUtil.h`)
 
 In other words, this CLI takes an input image, processes it through a list of image processing stages, and outputs the resulting image.
 
