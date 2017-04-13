@@ -1,0 +1,50 @@
+## Pipeline Command Line Interface
+
+Pipeline CLI is an interface that let's users convert an image into a new image that is processed through a predefined image processing pipeline. An image processing pipeline is simply a list of image processing stages and examples of such image processing stages are 
++ Scale
++ Descale
++ GamutMap
++ etc. (for full list see PipelineUtil.h)
+
+In other words, this CLI takes an input image, processes it through a list of image processing stages, and outputs the resulting image.
+
+### Example
+`python pipeline.py --build True --infile /approx-vision/pipelines/CLI/temp/example.png --outdir /approx-vision/pipelines/CLI/temp/output/ --version 12`
+
+The example above specifies CLI to 
++ `--build True`: freshly build C++ source code
++ `--infile /approx-vision/pipelines/CLI/temp/example.png`: use this as input image file
++ `--outdir /approx-vision/pipelines/CLI/temp/output/`: output resulting image to this directory
++ `--version 12`: use pipeline version 12 to convert input image file
+
+### Usage
+
+Run `python pipeline.py --help` to see the detailed usage of CLI. If options are not specified, the command line uses defaults which is set in `config/config.ini`
+
+    usage: pipeline.py [-h] [--build BUILD] [--infile INFILE] [--outdir OUTDIR]
+                   [--version VERSION] [--campath CAMPATH] [--wb WB]
+                   [--ctrl CTRL]
+
+    Runs Pipeline
+
+    optional arguments:
+      -h, --help         show this help message and exit
+      --build BUILD      'True' to compile pipeline source files, otherwise set to
+                     'False'
+      --infile INFILE    Filepath to input image file
+      --outdir OUTDIR    Path to output directory
+      --version VERSION  Pipeline version to run
+      --campath CAMPATH  Path to camera model
+      --wb WB            White balance index
+      --ctrl CTRL        Number of control points
+
+
+### Creating/Editing Pipeline Version
+In order to create or edit a pipeline, users can simply define or change pipeline versions in `config/config.ini`. This file lists full list of available pipeline stages that can be used to create a pipeline. The original list of pipeline stages reside in `core/PipelineUtil.h`. To define a new pipeline version, users can simply list pipeline stages deliminated by a single space.
+
+* Note: Not all combinations of pipeline stages are supported for native compatibility issues.
+
+### Using Different Camera Model
+The CLI supports any well defined camera models. In order to use custom camera model, users must define `.txt` files with the same naming convention used in `cam_models/NikonD7000`
+
+* Note: Default uses NikonD7000, which is defined under `cam_models/NikonD7000`
