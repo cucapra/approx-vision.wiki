@@ -9,19 +9,19 @@ Pipeline CLI is an command line tool for converting images. Specifically, images
 In other words, this CLI takes an input image, processes it through a list of image processing stages, and outputs the resulting image.
 
 ### Example
-`python pipeline.py --build True --infile /approx-vision/pipelines/CLI/temp/example.png --outdir /approx-vision/pipelines/CLI/temp/output/ --version 12`
+`python pipeline.py --build True --infile /approx-vision/pipelines/CLI/temp/example.png --outfile /approx-vision/pipelines/CLI/temp/output/output.png --version 12`
 
 The example above specifies CLI to 
 + `--build True`: freshly build C++ source code
 + `--infile /approx-vision/pipelines/CLI/temp/example.png`: use this as input image file
-+ `--outdir /approx-vision/pipelines/CLI/temp/output/`: output resulting image to this directory
++ `--outfile /approx-vision/pipelines/CLI/temp/output/output.png`: output resulting image to this file path
 + `--version 12`: use pipeline version 12 to convert input image file
 
 ### Usage
 
 Run `python pipeline.py --help` to see the detailed usage of CLI. If options are not specified, the command line uses defaults which is set in `config/config.ini`
 
-    usage: pipeline.py [-h] [--build BUILD] [--infile INFILE] [--outdir OUTDIR]
+    usage: pipeline.py [-h] [--build BUILD] [--infile INFILE] [--outfile OUTFILE]
                    [--version VERSION] [--campath CAMPATH] [--wb WB]
                    [--ctrl CTRL]
 
@@ -32,7 +32,7 @@ Run `python pipeline.py --help` to see the detailed usage of CLI. If options are
       --build BUILD      'True' to compile pipeline source files, otherwise set to
                      'False'
       --infile INFILE    Filepath to input image file
-      --outdir OUTDIR    Path to output directory
+      --outfile OUTDIR   Filepath to output image file
       --version VERSION  Pipeline version to run
       --campath CAMPATH  Path to camera model
       --wb WB            White balance index
