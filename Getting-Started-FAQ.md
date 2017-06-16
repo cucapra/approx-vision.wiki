@@ -2,29 +2,32 @@
 
 0. Clone this github repo into a location of your preference. It may take a little while since this repo contains large reference images.
 
-    `> git clone git@github.com:cucapra/approx-vision.git`
+    ssh: `> git clone git@github.com:cucapra/approx-vision.git`
+    https: `> git clone https://github.com/cucapra/approx-vision.git`
 
-1. Acquire the docker image:
+1. If you haven't already, install Docker. See our Docker guide [here](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
+
+2. Acquire the docker image:
 
     `> docker pull mbuckler/approx-vision`
 
-2. Run a docker container. Include both the input data and approx-vision repo as volumes
+3. Run a docker container. Include both the input data and approx-vision repo as volumes
 
     `> docker run -v <path to your image directory>:/datasets -v <path to your approx-vision clone>:/approx-vision -it mbuckler/approx-vision /bin/bash`
 
-3. Navigate to the pipeline directory
+4. Navigate to the pipeline directory
 
     `> cd /approx-vision/pipelines/common`
 
-4. Compile the pipeline version of your choice. If you want to convert from PNG to RAW, use version 1
+5. Compile the pipeline version of your choice. If you want to convert from PNG to RAW, use version 1
 
     `> make version=1`
 
-5. Halide only accepts PNG's as input. If your image is a JPEG or in some other image format, first convert it to PNG. 
+6. Halide only accepts PNG's as input. If your image is a JPEG or in some other image format, first convert it to PNG. 
 
     `> convert /datasets/your_image.jpeg /datasets/your_image.png`
 
-6. Run the pipeline on your image. The result will be stored as `output.png`
+7. Run the pipeline on your image. The result will be stored as `output.png`
 
     `> ./pipeline_V1.o /datasets/your_image.png`
 
