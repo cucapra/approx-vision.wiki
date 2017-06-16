@@ -8,7 +8,7 @@ datasets/
 ||v0/
 ||v1/
 ||more versions...
-|lfw/
+|cifar-10/
 ||v0/
 ||v1/
 ||more versions...
