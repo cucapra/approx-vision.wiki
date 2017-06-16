@@ -12,15 +12,15 @@ If you only need to do only dataset conversion and/or run the non deep learning 
 
     2.a) Add the docker group
 
-        `sudo groupadd docker`
+        > sudo groupadd docker
 
     2.b) Add the connected user to the docker group
 
-        `sudo gpasswd -a ${USER} docker`
+        > sudo gpasswd -a ${USER} docker
 
     2.c) Restart the docker daemon
 
-        `sudo service docker restart`
+        > sudo service docker restart
 
     2.d) Log out from your account and then log in again
 
