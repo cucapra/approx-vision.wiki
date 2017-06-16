@@ -4,9 +4,9 @@ If you only need to do only dataset conversion and/or run the non deep learning 
 
 1) Install Docker
 
-    General instructions: [https://docs.docker.com/engine/installation/](https://docs.docker.com/engine/installation/)
+    General instructions can be found [here](https://docs.docker.com/engine/installation/)
 
-    For Ubuntu 16.04: [https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
+    For instructions specific to Ubuntu 16.04 see [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
 
 2) Add your user name to the docker group. Note that this means that you are giving your user account unlimited sudo access ([see here](https://fosterelli.co/privilege-escalation-via-docker.html)). If you skip this step you will need to use sudo every time you use docker and all files produced by your docker images will be owned by root. Do _not_ use docker.io as it will not work with NVIDIA docker (the next step)
 
