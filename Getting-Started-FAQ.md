@@ -3,6 +3,7 @@
 0. Clone this github repo into a location of your preference. It may take a little while since this repo contains large reference images.
 
     ssh: `> git clone git@github.com:cucapra/approx-vision.git`
+
     https: `> git clone https://github.com/cucapra/approx-vision.git`
 
 1. If you haven't already, install Docker. See our Docker guide [here](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
