@@ -1,6 +1,6 @@
 ## Pipeline Command Line Interface
 
-Pipeline CLI is an command line tool for converting images. Specifically, images are converted by processing the input images through predefined image processing pipelines. An image processing pipeline is a list of image processing stages and the following are a few examples of image processing stages:
+Pipeline CLI is an command line tool for converting images. Specifically, images are converted by processing the input images through predefined image processing pipelines. An image processing pipeline is a list of image processing stages. The following are a few examples of image processing stages:
 + Scale
 + Descale
 + GamutMap
@@ -9,6 +9,17 @@ Pipeline CLI is an command line tool for converting images. Specifically, images
 In other words, this CLI takes an input image, processes it through a list of image processing stages, and outputs the resulting image.
 
 ### Example
+
+0. Run a docker container. Include both the input data and approx-vision repo as volumes
+
+  `> docker run -v <path to datasets>:/datasets -v <path to approx-vision>:/approx-vision -it mbuckler/approx-vision /bin/bash`
+
+1. Navigate to the CLI directory
+
+  `> cd /approx-vision/pipelines/CLI`
+
+2. Run a CLI example
+
 `python pipeline.py --build True --infile /approx-vision/pipelines/CLI/temp/example.png --outfile /approx-vision/pipelines/CLI/temp/output/output.png --version 12`
 
 The example above specifies CLI to 
@@ -44,7 +55,6 @@ In order to create or edit a pipeline, users can simply define or change pipelin
 
 * Note: Not all combinations of pipeline stages are supported for native compatibility issues.
 
-### Using Different Camera Model
-The CLI supports any well defined camera models. In order to use custom camera model, users must define `.txt` files with the same naming convention used in `cam_models/NikonD7000`
+### Using A Different Camera Model
 
-* Note: Default uses NikonD7000, which is defined under `cam_models/NikonD7000`
+Please see the [FAQ](https://github.com/cucapra/approx-vision/wiki/Getting-Started-FAQ) for information on adding a new camera model. The default for the CLI is the NikonD7000 which is defined under [approx-vision/cam_models/NikonD7000](https://github.com/cucapra/approx-vision/tree/master/cam_models/NikonD7000).
