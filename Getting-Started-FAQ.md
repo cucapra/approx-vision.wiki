@@ -1,4 +1,4 @@
-## How do I convert an image (from PNG to RAW)?
+## How do I convert an image (from JPEG to RAW)?
 
 0. Clone this github repo into a location of your preference. It may take a little while since this repo contains large reference images.
 
