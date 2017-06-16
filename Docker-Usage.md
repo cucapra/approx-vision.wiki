@@ -28,12 +28,12 @@ If you only need to do only dataset conversion and/or run the non deep learning 
 
 4) Pull whatever image you require. This is based on what task you would like to do. See the section of the wiki on that task for which image you need. Below is an example for the mbuckler/approx-vision image for dataset conversion.
 
-`> docker pull mbuckler/approx-vision`
+    `> docker pull mbuckler/approx-vision`
 
 5) Rebuilding docker images
 
-You should not need to rebuild images, and it is not recommended. If you must do so, the Dockerfiles can be found in the [approx-vision/docker](https://github.com/cucapra/approx-vision/tree/master/docker) directory within this repo.
+    You should not need to rebuild images, and it is not recommended. If you must do so, the Dockerfiles can be found in the [approx-vision/docker](https://github.com/cucapra/approx-vision/tree/master/docker) directory within this repo.
 
 6) If you find yourself with questions outside of our specific use case then see their website for broader documentation
 
-[https://docs.docker.com/](https://docs.docker.com/)
+    [https://docs.docker.com/](https://docs.docker.com/)
