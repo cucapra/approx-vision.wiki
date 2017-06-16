@@ -51,7 +51,7 @@ If you absolutely must use your new stage in the command line interface, you can
 
 ## How can I get a different camera model or learn a new camera model?
 
-We use camera models for forward and reverse color transformations, gamut mapping, and tone mapping which have been kindly provided by [Dr. Michael Brown's group](http://www.comp.nus.edu.sg/~brown/). More such models, model format details, code to learn new models, and their accompanying paper can all be found [here](http://www.comp.nus.edu.sg/~brown/radiometric_calibration/).
+We use camera models for forward and reverse color transformations, gamut mapping, and tone mapping which have been kindly provided by [Dr. Michael Brown's group](http://www.comp.nus.edu.sg/~brown/). More such models, model format details, code to learn new models, and their accompanying paper can all be found [here](http://www.comp.nus.edu.sg/~brown/radiometric_calibration/). Once you download or train your new camera model, place it in [approx-vision/cam_models](https://github.com/cucapra/approx-vision/tree/master/cam_models) and update both [ImgPipeConfig.h](https://github.com/cucapra/approx-vision/blob/master/pipelines/common/ImgPipeConfig.h) and [config.ini](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/config/config.ini).
 
 ## How do I use Docker?
 
