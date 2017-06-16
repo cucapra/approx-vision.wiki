@@ -2,9 +2,11 @@
 
 ## What do the pipeline version numbers correspond to?
 
-## How do I make a new conversion pipeline?
+## How do I create a new conversion pipeline?
 
-## How do I make a new pipeline stage?
+You have two options for making a new pipeline. If you simply want to re-arrange pre-existing stages then you can use the convenient [Pipeline Command Line Interface](https://github.com/cucapra/approx-vision/wiki/Pipeline-Command-Line-Interface). If you want fine grained control of the pipeline code or want your pipeline to use a custom stage that you've added then you will want to make a new [Halide](http://halide-lang.org/) file for your pipeline in the [approx-vision/pipelines/common](https://github.com/cucapra/approx-vision/tree/master/pipelines/common) directory. This is relatively straightforward and an example of such a file is [pipeline_V1.cpp](https://github.com/cucapra/approx-vision/blob/master/pipelines/common/pipeline_V1.cpp) or any others in that directory. As long as you name your new pipeline as 'pipeline_VXX.cpp' where the 'XX' refers to your pipeline's version number, you will be able to compile your new pipeline in the [approx-vision/pipelines/common](https://github.com/cucapra/approx-vision/tree/master/pipelines/common) directory with 'make verion=XX'.
+
+## How do I add a new pipeline stage?
 
 Making a new stage is relatively painless! Simply add a [Halide](http://halide-lang.org/) function constructor with the behavior of your new stage to [pipe_stages.cpp](https://github.com/cucapra/approx-vision/blob/master/pipelines/common/pipe_stages.cpp), and also add that function to [pipe_stages.h](https://github.com/cucapra/approx-vision/blob/master/pipelines/common/pipe_stages.h). Two things to keep in mind: 1) You will be adding a Halide function constructor (not a Halide function) which returns a pointer to your actual function. This enables each pipeline to be a modular construction of these stages (otherwise each Halide function definition would need to explicitly state which pipeline stage was before it). 2) The input and output intensity range for all pipeline stages is 0-1, with the exception of scale (which converts from 0-255 to 0-1) and descale (which converts from 0-1 to 0-255)
 
