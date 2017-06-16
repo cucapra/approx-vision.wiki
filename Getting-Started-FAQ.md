@@ -50,7 +50,7 @@ Making a new stage is relatively painless! Simply add a [Halide](http://halide-l
 
 It is also important to note that any new stages will unfortunately not be supported by the [Pipeline Command Line Interface](https://github.com/cucapra/approx-vision/wiki/Pipeline-Command-Line-Interface). This means that to use your new stage in a pipeline you will need to create a new pipeline version Halide file in [approx-vision/pipelines/common](https://github.com/cucapra/approx-vision/tree/master/pipelines/common). This is fairly straightforward however, and an example of such a file is [pipeline_V1.cpp](https://github.com/cucapra/approx-vision/blob/master/pipelines/common/pipeline_V1.cpp) or any others in that directory. 
 
-If you absolutely must use your new stage in the command line interface, you can add it by editing [PipelineUtil.cpp](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/core/PipelineUtil.cpp), [PipelineUtil.h](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/core/PipelineUtil.h), and [Pipeline.cpp](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/core/Pipeline.cpp). The files are well commented so you should be able to find your way. 
+If you want to use your new stage in the command line interface, you can add it by editing [PipelineUtil.cpp](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/core/PipelineUtil.cpp), [PipelineUtil.h](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/core/PipelineUtil.h), and [Pipeline.cpp](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/core/Pipeline.cpp). The files are well commented so you should be able to find your way. 
 
 ## How can I get a different camera model or learn a new camera model?
 
