@@ -2,7 +2,7 @@ Welcome to the approx-vision wiki! This wiki provides documentation on how to ru
 
 # [Getting Started FAQ](https://github.com/cucapra/approx-vision/wiki/Getting-Started-FAQ)
 
-Some tips on getting started
+Some tips on how to get started
 
 # [Dataset Conversion](https://github.com/cucapra/approx-vision/wiki/Dataset-Conversion)
 
