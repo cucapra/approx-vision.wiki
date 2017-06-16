@@ -4,7 +4,7 @@
 
 1. Acquire the docker image:
 
-  `> docker pull mbuckler/approx-vision`
+    `> docker pull mbuckler/approx-vision`
 
 2. Run a docker container. Include both the input data and approx-vision repo as volumes
 
