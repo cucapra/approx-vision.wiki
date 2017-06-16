@@ -28,7 +28,6 @@
 
     `> ./pipeline_V1.o /datasets/your_image.png`
 
-
 ## How do I convert an entire dataset?
 
 We have provided conversion scripts for CIFAR-10, VOC-2007, Middlebury Optical Flow, Middlebury Depth from Stereo, Strecha MVS, LFW, CASIA, and COCO. Instructions for how to use these scripts can be found [here](https://github.com/cucapra/approx-vision/wiki/Dataset-Conversion). If you would like to convert a dataset which we don't currently support you can write a new python scheduling script using the existing scripts in [approx-vision/pipelines](https://github.com/cucapra/approx-vision/tree/master/pipelines) as reference. An example using multi-thread parallelism can be seen in our [CASIA converter](https://github.com/cucapra/approx-vision/blob/master/pipelines/casia/sched.py).
@@ -52,6 +51,10 @@ If you absolutely must use your new stage in the command line interface, you can
 ## How can I get a different camera model or learn a new camera model?
 
 We use camera models for forward and reverse color transformations, gamut mapping, and tone mapping which have been kindly provided by [Dr. Michael Brown's group](http://www.comp.nus.edu.sg/~brown/). More such models, model format details, code to learn new models, and their accompanying paper can all be found [here](http://www.comp.nus.edu.sg/~brown/radiometric_calibration/). Once you download or train your new camera model, place it in [approx-vision/cam_models](https://github.com/cucapra/approx-vision/tree/master/cam_models) and update both [ImgPipeConfig.h](https://github.com/cucapra/approx-vision/blob/master/pipelines/common/ImgPipeConfig.h) and [config.ini](https://github.com/cucapra/approx-vision/blob/master/pipelines/CLI/config/config.ini).
+
+## How do I run the vision benchmarks that you support?
+
+See [here](https://github.com/cucapra/approx-vision/wiki/Vision-Benchmarks) for details.
 
 ## How do I use Docker?
 
