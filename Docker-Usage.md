@@ -8,17 +8,17 @@ If you only need to do only dataset conversion and/or run the non deep learning 
 
 2) Add your user name to the docker group. Note that this means that you are giving your user account unlimited sudo access ([see here](https://fosterelli.co/privilege-escalation-via-docker.html)). If you skip this step you will need to use sudo every time you use docker and all files produced by your docker images will be owned by root. Do _not_ use docker.io as it will not work with NVIDIA docker (the next step)
 
-2.a) Add the docker group
+    2.a) Add the docker group
 
-`sudo groupadd docker`
+        `sudo groupadd docker`
 
-2.b) Add the connected user to the docker group
+    2.b) Add the connected user to the docker group
 
-`sudo gpasswd -a ${USER} docker`
+        `sudo gpasswd -a ${USER} docker`
 
-2.c) Restart the docker daemon
+    2.c) Restart the docker daemon
 
-`sudo service docker restart`
+        `sudo service docker restart`
 
 2.d) Log out from your account and then log in again
 
