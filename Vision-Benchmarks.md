@@ -1,6 +1,6 @@
-Using any of the vision benchmarks requires the use of a Docker image. For instructions on how to install and use docker see [Docker Usage](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
+Each vision benchmark comes with its own Docker image. For instructions on how to install and use Docker see [Docker Usage](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
 
-The directory structure expected in your dataset directory is as shown below. The original dataset (which hasn't been converted) is placed in v0, and all other version directories are created by running the conversion scripts.
+The directory structure expected in your dataset directory is as shown below. Each original dataset (the one you've downloaded and hasn't been converted) is placed in v0, and all other version directories are created by running the conversion scripts explained below.
 
 ```
 datasets/
