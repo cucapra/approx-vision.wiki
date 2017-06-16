@@ -8,7 +8,7 @@ CIFAR-10, VOC-2007, Middlebury Optical Flow, Middlebury Depth from Stereo, Strec
 
 LeNet, ResNet, Faster RCNN, Farneback Optical Flow, Stereo SGBM, OpenMVG, DeepMask, OpenFace
 
-# [Conversion Command Line Interface](https://github.com/cucapra/approx-vision/wiki/Pipeline-Command-Line-Interface)
+# [Pipeline Command Line Interface](https://github.com/cucapra/approx-vision/wiki/Pipeline-Command-Line-Interface)
 
 Configurable image conversion pipelines
 
