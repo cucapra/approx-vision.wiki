@@ -7,3 +7,11 @@ CIFAR-10, VOC-2007, Middlebury Optical Flow, Middlebury Depth from Stereo, Strec
 # [Vision Benchmarks](https://github.com/cucapra/approx-vision/wiki/Vision-Benchmarks)
 
 LeNet, ResNet, Faster RCNN, Farneback Optical Flow, Stereo SGBM, OpenMVG, DeepMask, OpenFace
+
+# [Conversion Command Line Interface](https://github.com/cucapra/approx-vision/wiki/Pipeline-Command-Line-Interface)
+
+Configurable image conversion pipelines
+
+# [Getting Started FAQ](https://github.com/cucapra/approx-vision/wiki/Getting-Started-FAQ)
+
+Some tips on getting started
