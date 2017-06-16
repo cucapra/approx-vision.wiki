@@ -7,7 +7,7 @@
 
 1. If you haven't already, install Docker. See our Docker guide [here](https://github.com/cucapra/approx-vision/wiki/Docker-Usage).
 
-2. Acquire the docker image:
+2. Acquire the Docker approx-vision image:
 
     `> docker pull mbuckler/approx-vision`
 
@@ -25,9 +25,9 @@
 
 6. Halide only accepts PNG's as input. If your image is a JPEG or in some other image format, first convert it to PNG. 
 
-    `> convert /datasets/your_image.jpeg /datasets/your_image.png`
+    `> convert /datasets/your_image.jpeg /datasets/your_image.png /desired/output/path/`
 
-7. Run the pipeline on your image. The result will be stored as `output.png`
+7. Run the pipeline on your image. The result will be stored as `output.png` in the output path that you specified.
 
     `> ./pipeline_V1.o /datasets/your_image.png`
 
