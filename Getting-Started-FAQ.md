@@ -8,23 +8,23 @@
 
 2. Run a docker container. Include both the input data and approx-vision repo as volumes
 
-  `> docker run -v <path to your image directory>:/datasets -v <path to your approx-vision clone>:/approx-vision -it mbuckler/approx-vision /bin/bash`
+    `> docker run -v <path to your image directory>:/datasets -v <path to your approx-vision clone>:/approx-vision -it mbuckler/approx-vision /bin/bash`
 
 3. Navigate to the pipeline directory
 
-  `> cd /approx-vision/pipelines/common`
+    `> cd /approx-vision/pipelines/common`
 
 4. Compile the pipeline version of your choice. If you want to convert from PNG to RAW, use version 1
 
-  `> make version=1`
+    `> make version=1`
 
 5. Run the pipeline on your image. The result will be stored as `output.png`
 
-  `> ./pipeline_V1.o /datasets/your_image.png`
+    `> ./pipeline_V1.o /datasets/your_image.png`
 
 Follow up: Halide only accepts PNG's as input. If your image is a JPEG or in some other kind of image format, first convert it to PNG. 
 
-  `> convert /datasets/your_image.jpeg /datasets/your_image.png`
+    `> convert /datasets/your_image.jpeg /datasets/your_image.png`
 
 ## How do I convert an entire dataset?
 
