@@ -1,4 +1,4 @@
-Welcome to the approx-vision wiki! This wiki provides documentation on how to run the imaging pipelines, and benchmarks associated with the approx-vision project.
+Welcome to the approx-vision wiki! This wiki provides documentation on how to run the imaging pipelines and benchmarks associated with the approx-vision project.
 
 # [Dataset Conversion](https://github.com/cucapra/approx-vision/wiki/Dataset-Conversion)
 
