@@ -127,7 +127,7 @@ OpenFace is separated into two steps, one for training (on the casia dataset) an
 
 ### Testing
 
-Note: this LFW experiment is taken from [this link] (https://cmusatyalab.github.io/openface/models-and-accuracies/)
+Note: this LFW experiment is taken from [this link](https://cmusatyalab.github.io/openface/models-and-accuracies/)
 
 1. Remove any caches which were made by previous training or testing steps. Note that this step depends on which version to are running with, so the line below must be modified to fit this.
 
