@@ -12,15 +12,15 @@ In other words, this CLI takes an input image, processes it through a list of im
 
 0. Run a docker container. Include both the input data and approx-vision repo as volumes
 
-  `> docker run -v <path to datasets>:/datasets -v <path to approx-vision>:/approx-vision -it mbuckler/approx-vision /bin/bash`
+    `> docker run -v <path to datasets>:/datasets -v <path to approx-vision>:/approx-vision -it mbuckler/approx-vision /bin/bash`
 
 1. Navigate to the CLI directory
 
-  `> cd /approx-vision/pipelines/CLI`
+    `> cd /approx-vision/pipelines/CLI`
 
 2. Run a CLI example
 
-`python pipeline.py --build True --infile /approx-vision/pipelines/CLI/temp/example.png --outfile /approx-vision/pipelines/CLI/temp/output/output.png --version 12`
+    `python pipeline.py --build True --infile /approx-vision/pipelines/CLI/temp/example.png --outfile /approx-vision/pipelines/CLI/temp/output/output.png --version 12`
 
 The example above specifies CLI to 
 + `--build True`: freshly build C++ source code
