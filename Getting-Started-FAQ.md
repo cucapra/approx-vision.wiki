@@ -1,8 +1,12 @@
 ## How do I convert an image (from JPEG to RAW)?
 
+## How do I convert an entire dataset?
+
+We have provided conversion scripts for CIFAR-10, VOC-2007, Middlebury Optical Flow, Middlebury Depth from Stereo, Strecha MVS, LFW, CASIA, and COCO. Instructions for how to use these scripts can be found [here](https://github.com/cucapra/approx-vision/wiki/Dataset-Conversion). If you would like to convert a dataset which we don't currently support you can write a new python scheduling script using the existing scripts in [approx-vision/pipelines](https://github.com/cucapra/approx-vision/tree/master/pipelines) as reference. An example using multi-thread parallelism can be seen in our [CASIA converter](https://github.com/cucapra/approx-vision/blob/master/pipelines/casia/sched.py).
+
 ## What do the pipeline version numbers correspond to?
 
-Each pipeline version corresponds to a specific conversion pipeline configuration. To find a mapping of which version number corresponds to which configuration see our list [here](https://github.com/cucapra/approx-vision/wiki/Pipeline-Versions).
+Each pipeline version number corresponds to a specific conversion pipeline configuration. To find a mapping of which version number corresponds to which configuration see our list [here](https://github.com/cucapra/approx-vision/wiki/Pipeline-Versions).
 
 ## How do I create a new conversion pipeline?
 
