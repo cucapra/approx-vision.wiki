@@ -2,6 +2,8 @@
 
 0. Clone this github repo into a location of your preference. It may take a little while since this repo contains large reference images.
 
+    `> git clone git@github.com:cucapra/approx-vision.git`
+
 1. Acquire the docker image:
 
     `> docker pull mbuckler/approx-vision`
