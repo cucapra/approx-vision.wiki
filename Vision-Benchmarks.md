@@ -4,15 +4,15 @@ The directory structure expected for each dataset in your datasets directory is 
 
 ```
 datasets/
-|casia/
-||v0/
-||v1/
-||more versions...
-|cifar-10/
-||v0/
-||v1/
-||more versions...
-|more datasets...
+| casia/
+| | v0/
+| | v1/
+| | more versions...
+| cifar-10/
+| | v0/
+| | v1/
+| | more versions...
+| more datasets...
 ```
 
 ## LeNet
