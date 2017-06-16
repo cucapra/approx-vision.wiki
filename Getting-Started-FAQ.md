@@ -20,13 +20,14 @@
 
     `> make version=1`
 
-5. Run the pipeline on your image. The result will be stored as `output.png`
+5. Halide only accepts PNG's as input. If your image is a JPEG or in some other image format, first convert it to PNG. 
+
+    `> convert /datasets/your_image.jpeg /datasets/your_image.png`
+
+6. Run the pipeline on your image. The result will be stored as `output.png`
 
     `> ./pipeline_V1.o /datasets/your_image.png`
 
-Follow up: Halide only accepts PNG's as input. If your image is a JPEG or in some other kind of image format, first convert it to PNG. 
-
-    `> convert /datasets/your_image.jpeg /datasets/your_image.png`
 
 ## How do I convert an entire dataset?
 
