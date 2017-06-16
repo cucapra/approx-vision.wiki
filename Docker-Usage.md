@@ -22,13 +22,9 @@ If you only need to do only dataset conversion and/or run the non deep learning 
 
         `sudo service docker restart`
 
-2.d) Log out from your account and then log in again
+    2.d) Log out from your account and then log in again
 
-For the deep learning benchmarks you will need to also use the NVIDIA specialized docker. If you do not need to run these benchmarks you can safely skip this step. Note that you will also need to install the correct NVIDIA drivers for your GPU. All benchmarks use CUDA 7.5, so as long as your drivers meet requirements for CUDA 7.5 (no need to actually install CUDA 7.5) you should be fine.
-
-3) Install NVIDIA Docker
-
-[https://github.com/NVIDIA/nvidia-docker](https://github.com/NVIDIA/nvidia-docker)
+3) If you want to run our supported deep learning benchmarks you will also need an NVIDIA GPU, NVIDIA GPU drivers, and NVIDIA Docker. If you do not need to run these benchmarks you can safely skip this step. All benchmarks use CUDA 7.5, so as long as your drivers meet requirements for CUDA 7.5 you should be fine. Installation instructions for NVIDIA Docker can be found [here](https://github.com/NVIDIA/nvidia-docker), and a guide for how to install NVIDIA drivers on a Linux system can be found [here](http://www.markbuckler.com/post/install-cuda/).
 
 4) Pull whatever image you require. This is based on what task you would like to do. See the section of the wiki on that task for which image you need. Below is an example for the mbuckler/approx-vision image for dataset conversion.
 
@@ -36,7 +32,7 @@ For the deep learning benchmarks you will need to also use the NVIDIA specialize
 
 5) Rebuilding docker images
 
-You should not need to rebuild images, and it is not recommended. If you must do so, the Dockerfiles can be found in the approx-vision/docker folder within this repo.
+You should not need to rebuild images, and it is not recommended. If you must do so, the Dockerfiles can be found in the [approx-vision/docker](https://github.com/cucapra/approx-vision/tree/master/docker) directory within this repo.
 
 6) If you find yourself with questions outside of our specific use case then see their website for broader documentation
 
